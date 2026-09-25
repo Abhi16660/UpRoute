@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+*.db
+uploads/
+output/
+temp/
+questions(1).xlsx
+dist/
+build/
+*.log
